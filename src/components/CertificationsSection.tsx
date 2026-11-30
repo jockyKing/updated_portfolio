@@ -23,7 +23,6 @@ export function CertificationsSection({
       <div className="container">
         <div className="section-header-row">
           <div className="section-heading">
-            <span className="section-index">04.</span>
             <h2>Certifications</h2>
           </div>
           <p className="section-subnote">

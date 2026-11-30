@@ -5,7 +5,6 @@ export function HeroSection() {
     <section className="hero">
       <div className="container hero-grid">
         <div className="hero-copy">
-          <p className="eyebrow">{PROFILE.eyebrow}</p>
           <h1>{PROFILE.headline}</h1>
           <p className="hero-lead">{PROFILE.lead}</p>
           <div className="hero-actions">

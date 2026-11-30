@@ -2,7 +2,6 @@ export type ProjectCategory = 'excel' | 'sql' | 'dashboards';
 
 export interface ProjectItem {
   id: string;
-  number: string;
   metaCategory: string;
   domain: string;
   title: string;
@@ -44,13 +43,12 @@ export interface CertificationItem {
 
 export const PROFILE = {
   brand: 'Jocky',
-  eyebrow: 'Data Analytics Portfolio · Bulacan State University',
-  headline: 'Turning messy data into clear, actionable decisions.',
-  lead: 'I am Jocky, a data analytics student focused on cleaning raw datasets, querying patterns in SQL, and translating findings into plain-language dashboards.',
+  headline: 'Turning messy data into clear, actionable decisions',
+  lead: 'Data analytics student focused on cleaning raw datasets, querying patterns in SQL, and translating findings into plain-language dashboards.',
   aboutLead:
-    "I'm a data analytics student at Bulacan State University who enjoys finding meaningful patterns in raw data and explaining them in plain language.",
+    "I'm studying data analytics at Bulacan State University, turning raw records into clear answers teams can act on.",
   aboutBody:
-    "Whether working with spreadsheets, relational queries, or executive dashboards, my goal is to bridge technical analysis and practical decision-making. After graduation, I'm looking for an entry-level data analyst role where I can help teams answer clearer questions and act with confidence.",
+    "Working across spreadsheets, relational queries, and executive dashboards, I aim to bridge technical analysis and everyday decision-making. After graduation, I'm looking for an entry-level data analyst role.",
   institution: 'Bulacan State University',
   discipline: 'Data Analytics',
   location: 'Bulacan, Philippines',
@@ -105,7 +103,6 @@ export const SKILL_GROUPS: SkillGroup[] = [
 export const PROJECTS: ProjectItem[] = [
   {
     id: 'sales',
-    number: '01',
     metaCategory: 'Excel',
     domain: 'Business Analysis',
     title: 'Sales Performance Analysis',
@@ -117,7 +114,7 @@ export const PROJECTS: ProjectItem[] = [
     cvDescription:
       'Cleaned raw retail sales data and built dynamic Pivot Table KPI dashboards to identify profit-driving products, regional performance, and margin impact from promotional discounting.',
     caseStudy: {
-      meta: '01 · Excel · Business Analysis',
+      meta: 'Excel · Business Analysis',
       summary:
         'Analyzed a multi-region retail sales dataset to uncover which product categories and territories generate the strongest profit margins.',
       question:
@@ -133,7 +130,6 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'churn',
-    number: '02',
     metaCategory: 'SQL',
     domain: 'Retention Analytics',
     title: 'Customer Churn Insights',
@@ -145,7 +141,7 @@ export const PROJECTS: ProjectItem[] = [
     cvDescription:
       'Wrote SQL queries using joins, CTEs, and conditional aggregations to segment customer behavior and tenure, uncovering early-stage churn indicators and retention opportunities.',
     caseStudy: {
-      meta: '02 · SQL · Retention Analytics',
+      meta: 'SQL · Retention Analytics',
       summary:
         'Explored customer tenure, billing history, and engagement behavior to identify early churn signals and practical retention actions.',
       question:
@@ -161,7 +157,6 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'regional',
-    number: '03',
     metaCategory: 'Power BI',
     domain: 'Operations KPI',
     title: 'Regional Revenue & Margin Tracker',
@@ -173,7 +168,7 @@ export const PROJECTS: ProjectItem[] = [
     cvDescription:
       'Built a multi-page BI report comparing monthly sales velocity against regional targets to spotlight underperforming product lines and variance drivers.',
     caseStudy: {
-      meta: '03 · Power BI & Tableau · Operations KPI',
+      meta: 'Power BI & Tableau · Operations KPI',
       summary:
         'Designed an executive-ready BI report comparing monthly revenue velocity against regional targets to spot underperforming categories early.',
       question:

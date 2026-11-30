@@ -31,7 +31,6 @@ export function ProjectsSection({ onSelectProject }: ProjectsSectionProps) {
       <div className="container">
         <div className="projects-header">
           <div className="section-heading">
-            <span className="section-index">03.</span>
             <h2>Selected Projects</h2>
           </div>
 
@@ -53,8 +52,6 @@ export function ProjectsSection({ onSelectProject }: ProjectsSectionProps) {
           {visibleProjects.map((project) => (
             <article className="project-card" key={project.id}>
               <div className="project-meta">
-                <span>{project.number}</span>
-                <span aria-hidden="true">·</span>
                 <span>{project.metaCategory}</span>
                 <span aria-hidden="true">·</span>
                 <span>{project.domain}</span>

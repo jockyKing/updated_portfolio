@@ -6,7 +6,6 @@ export function SkillsSection() {
       <div className="container">
         <div className="section-header-row">
           <div className="section-heading">
-            <span className="section-index">02.</span>
             <h2>Skills &amp; Tools</h2>
           </div>
           <p className="section-subnote">

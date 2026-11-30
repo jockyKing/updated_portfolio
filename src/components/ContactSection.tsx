@@ -41,7 +41,6 @@ export function ContactSection() {
     <section id="contact" className="section-block section-contact">
       <div className="container editorial-split">
         <div className="section-heading">
-          <span className="section-index">05.</span>
           <h2>Contact</h2>
         </div>
 

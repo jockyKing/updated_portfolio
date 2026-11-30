@@ -5,7 +5,6 @@ export function AboutSection() {
     <section id="about" className="section-block">
       <div className="container editorial-split">
         <div className="section-heading">
-          <span className="section-index">01.</span>
           <h2>About Me</h2>
         </div>
         <div className="about-content">
